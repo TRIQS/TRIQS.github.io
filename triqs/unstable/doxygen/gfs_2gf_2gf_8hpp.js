@@ -1,6 +1,5 @@
 var gfs_2gf_2gf_8hpp =
 [
-    [ "triqs::gfs::gf&lt; M, Target, Layout &gt;::target_and_shape_t", "structtriqs_1_1gfs_1_1gf_1_1target__and__shape__t.html", "structtriqs_1_1gfs_1_1gf_1_1target__and__shape__t" ],
     [ "triqs::gfs::target_value_t", "group__triqs-gfs-utils.html#ga23f47bfa40b9d93d2b5a2164d9d4caf9", null ],
     [ "triqs::gfs::get_mesh", "group__triqs-gfs-utils.html#ga50b98ad13f1be492bf569eda8b1d454b", null ],
     [ "triqs::gfs::gf", "gfs_2gf_2gf_8hpp.html#a777555a7fb301cf91a3a21761dbad2dd", null ],

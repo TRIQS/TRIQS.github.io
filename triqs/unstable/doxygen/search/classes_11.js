@@ -2,7 +2,7 @@ var searchData=
 [
   ['tail_5ffitter_0',['tail_fitter',['../classtriqs_1_1mesh_1_1tail__fitter.html',1,'triqs::mesh']]],
   ['tail_5ffitter_5fhandle_1',['tail_fitter_handle',['../classtriqs_1_1mesh_1_1tail__fitter__handle.html',1,'triqs::mesh']]],
-  ['target_5fand_5fshape_5ft_2',['target_and_shape_t',['../structtriqs_1_1gfs_1_1gf_1_1target__and__shape__t.html',1,'triqs::gfs::gf&lt; M, Target, Layout &gt;::target_and_shape_t'],['../structtriqs_1_1gfs_1_1gf__const__view_1_1target__and__shape__t.html',1,'triqs::gfs::gf_const_view&lt; M, Target, Layout &gt;::target_and_shape_t'],['../structtriqs_1_1gfs_1_1gf__view_1_1target__and__shape__t.html',1,'triqs::gfs::gf_view&lt; M, Target, Layout &gt;::target_and_shape_t']]],
+  ['target_5fand_5fshape_5ft_2',['target_and_shape_t',['../structtriqs_1_1gfs_1_1target__and__shape__t.html',1,'triqs::gfs']]],
   ['tb_5fhk_3',['tb_hk',['../classtriqs_1_1experimental_1_1lattice_1_1tb__hk.html',1,'triqs::experimental::lattice']]],
   ['tensor_5freal_5fvalued_4',['tensor_real_valued',['../structtriqs_1_1gfs_1_1tensor__real__valued.html',1,'triqs::gfs']]],
   ['tensor_5fvalued_5',['tensor_valued',['../structtriqs_1_1gfs_1_1tensor__valued.html',1,'triqs::gfs']]],

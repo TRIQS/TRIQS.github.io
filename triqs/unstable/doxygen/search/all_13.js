@@ -20,7 +20,7 @@ var searchData=
   ['set_5ftail_5ffit_5fparameters_17',['set_tail_fit_parameters',['../classtriqs_1_1mesh_1_1tail__fitter__handle.html#a49b39aa7949643c858baefa41ac0954a',1,'triqs::mesh::tail_fitter_handle']]],
   ['set_5fverbosity_18',['set_verbosity',['../classtriqs_1_1mc__tools_1_1mc__generic.html#a7638cb8a0d7dfa41763fd9f5871da415',1,'triqs::mc_tools::mc_generic']]],
   ['setup_5flss_19',['setup_lss',['../classtriqs_1_1mesh_1_1tail__fitter.html#a91b53e2d7e0db56305f30be467f34b9d',1,'triqs::mesh::tail_fitter']]],
-  ['shape_20',['shape',['../structtriqs_1_1gfs_1_1gf_1_1target__and__shape__t.html#acfab8828c540ca880dc763bbd49bb8e9',1,'triqs::gfs::gf::target_and_shape_t::shape()'],['../structtriqs_1_1gfs_1_1gf__const__view_1_1target__and__shape__t.html#a56ae207bb724458a9639665d24331c36',1,'triqs::gfs::gf_const_view::target_and_shape_t::shape()'],['../structtriqs_1_1gfs_1_1gf__view_1_1target__and__shape__t.html#a8ce85faa1d02268c8b625e82c01992de',1,'triqs::gfs::gf_view::target_and_shape_t::shape()']]],
+  ['shape_20',['shape',['../structtriqs_1_1gfs_1_1target__and__shape__t.html#ab94106bee06c4da2d899cec33ec20cb1',1,'triqs::gfs::target_and_shape_t']]],
   ['sign_21',['sign',['../group__triqs-meshes-utils.html#ga1f14243ea4ed60275c7c3d8edd7a5c52',1,'triqs::mesh']]],
   ['signal_5fhandler_2ehpp_22',['signal_handler.hpp',['../signal__handler_8hpp.html',1,'']]],
   ['simulation_23',['MC simulation',['../group__triqs-mc-simulation.html',1,'']]],

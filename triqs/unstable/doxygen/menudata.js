@@ -64,14 +64,12 @@ var menudata={children:[
 {text:"gfs::matrix_valued",url:"structtriqs_1_1gfs_1_1matrix__valued.html"},
 {text:"gfs::scalar_real_valued",url:"structtriqs_1_1gfs_1_1scalar__real__valued.html"},
 {text:"gfs::scalar_valued",url:"structtriqs_1_1gfs_1_1scalar__valued.html"},
+{text:"gfs::target_and_shape_t",url:"structtriqs_1_1gfs_1_1target__and__shape__t.html"},
 {text:"gfs::tensor_real_valued",url:"structtriqs_1_1gfs_1_1tensor__real__valued.html"},
 {text:"gfs::tensor_valued",url:"structtriqs_1_1gfs_1_1tensor__valued.html"}]},
-{text:"gfs::gf",url:"classtriqs_1_1gfs_1_1gf.html",children:[
-{text:"gfs::gf::target_and_shape_t",url:"structtriqs_1_1gfs_1_1gf_1_1target__and__shape__t.html"}]},
-{text:"gfs::gf_const_view",url:"classtriqs_1_1gfs_1_1gf__const__view.html",children:[
-{text:"gfs::gf_const_view::target_and_shape_t",url:"structtriqs_1_1gfs_1_1gf__const__view_1_1target__and__shape__t.html"}]},
-{text:"gfs::gf_view",url:"classtriqs_1_1gfs_1_1gf__view.html",children:[
-{text:"gfs::gf_view::target_and_shape_t",url:"structtriqs_1_1gfs_1_1gf__view_1_1target__and__shape__t.html"}]}]},
+{text:"gfs::gf",url:"classtriqs_1_1gfs_1_1gf.html"},
+{text:"gfs::gf_const_view",url:"classtriqs_1_1gfs_1_1gf__const__view.html"},
+{text:"gfs::gf_view",url:"classtriqs_1_1gfs_1_1gf__view.html"}]},
 {text:"GF functions",url:"group__triqs-gfs-functions.html",children:[
 {text:"GF basis conversions",url:"group__triqs-gfs-basis.html"},
 {text:"GF density",url:"group__triqs-gfs-density.html"},

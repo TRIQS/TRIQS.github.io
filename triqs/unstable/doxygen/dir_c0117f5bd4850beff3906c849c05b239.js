@@ -5,9 +5,9 @@ var dir_c0117f5bd4850beff3906c849c05b239 =
     [ "defs.hpp", "defs_8hpp.html", "defs_8hpp" ],
     [ "flatten.hpp", "flatten_8hpp.html", "flatten_8hpp" ],
     [ "gf.hpp", "gfs_2gf_2gf_8hpp.html", "gfs_2gf_2gf_8hpp" ],
-    [ "gf_const_view.hpp", "gf__const__view_8hpp.html", "gf__const__view_8hpp" ],
+    [ "gf_const_view.hpp", "gf__const__view_8hpp.html", null ],
     [ "gf_expr.hpp", "gf__expr_8hpp.html", "gf__expr_8hpp" ],
-    [ "gf_view.hpp", "gf__view_8hpp.html", "gf__view_8hpp" ],
+    [ "gf_view.hpp", "gf__view_8hpp.html", null ],
     [ "mpi.hpp", "gf_2mpi_8hpp.html", "gf_2mpi_8hpp" ],
     [ "targets.hpp", "targets_8hpp.html", "targets_8hpp" ]
 ];

@@ -79,18 +79,13 @@ var NAVTREE =
             [ "gfs::matrix_valued", "structtriqs_1_1gfs_1_1matrix__valued.html", null ],
             [ "gfs::scalar_real_valued", "structtriqs_1_1gfs_1_1scalar__real__valued.html", null ],
             [ "gfs::scalar_valued", "structtriqs_1_1gfs_1_1scalar__valued.html", null ],
+            [ "gfs::target_and_shape_t", "structtriqs_1_1gfs_1_1target__and__shape__t.html", null ],
             [ "gfs::tensor_real_valued", "structtriqs_1_1gfs_1_1tensor__real__valued.html", null ],
             [ "gfs::tensor_valued", "structtriqs_1_1gfs_1_1tensor__valued.html", null ]
           ] ],
-          [ "gfs::gf", "classtriqs_1_1gfs_1_1gf.html", [
-            [ "gfs::gf::target_and_shape_t", "structtriqs_1_1gfs_1_1gf_1_1target__and__shape__t.html", null ]
-          ] ],
-          [ "gfs::gf_const_view", "classtriqs_1_1gfs_1_1gf__const__view.html", [
-            [ "gfs::gf_const_view::target_and_shape_t", "structtriqs_1_1gfs_1_1gf__const__view_1_1target__and__shape__t.html", null ]
-          ] ],
-          [ "gfs::gf_view", "classtriqs_1_1gfs_1_1gf__view.html", [
-            [ "gfs::gf_view::target_and_shape_t", "structtriqs_1_1gfs_1_1gf__view_1_1target__and__shape__t.html", null ]
-          ] ]
+          [ "gfs::gf", "classtriqs_1_1gfs_1_1gf.html", null ],
+          [ "gfs::gf_const_view", "classtriqs_1_1gfs_1_1gf__const__view.html", null ],
+          [ "gfs::gf_view", "classtriqs_1_1gfs_1_1gf__view.html", null ]
         ] ],
         [ "GF functions", "group__triqs-gfs-functions.html", [
           [ "GF basis conversions", "group__triqs-gfs-basis.html", null ],
@@ -346,7 +341,7 @@ var NAVTREEINDEX =
 "MersenneRNG_8cpp.html",
 "dir_637353008f97467af61e59cfd4c9dc44.html",
 "group__triqs-utility-tuple.html",
-"traits_8hpp_source.html"
+"tuple__serialize_8hpp_source.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';
